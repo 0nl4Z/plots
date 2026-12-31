@@ -1,0 +1,19 @@
+name: Dzialki
+version: 1.0.0
+main: pl.dzialki.DzialkiPlugin
+api-version: '26.3'
+description: Dzialki z ochrona i przypisywaniem do gildii
+softdepend: [Vault, Ekonomia, Gildie]
+
+commands:
+  dzialka:
+    description: Dzialki
+    usage: /dzialka pomoc
+    aliases: [dz]
+    permission: dzialki.uzywaj
+
+permissions:
+  dzialki.uzywaj:
+    default: true
+  dzialki.admin:
+    default: op

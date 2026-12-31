@@ -1,0 +1,6 @@
+cena: 10000
+# promien 15 = dzialka 31x31, od dna do nieba
+promien: 15
+limit-na-gracza: 3
+# nazwy swiatow, w ktorych mozna zakladac dzialki
+swiaty: [world]
